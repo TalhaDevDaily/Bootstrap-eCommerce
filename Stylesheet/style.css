@@ -1,0 +1,19 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Maison Neue";
+}
+
+.navSpace {
+  display: flex !important;
+  justify-content: space-between !important;
+}
+
+.btnMenu {
+  display: flex !important;
+  gap: 24px !important;
+}
