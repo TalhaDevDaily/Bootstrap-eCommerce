@@ -4,8 +4,24 @@
   box-sizing: border-box;
 }
 
+html {
+  font-size: 62.5%;
+}
+
 body {
   font-family: "Maison Neue";
+}
+
+.container {
+  /* 1140px */
+  max-width: 120rem;
+  padding: 0 3.2rem;
+  margin: 0 auto;
+}
+
+.header-tertiary {
+  font-weight: 400;
+  font-size: 2.4rem;
 }
 
 .navSpace {
@@ -15,5 +31,28 @@ body {
 
 .btnMenu {
   display: flex !important;
-  gap: 24px !important;
+  gap: 2.4rem !important;
+}
+
+/* Hero Section */
+.section-hero {
+  height: 108rem;
+  background-image: url(../Images/Hero.png);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.section-category {
+  padding: 9rem 0;
+}
+
+.category-cards {
+  display: flex;
+  gap: 1rem;
+  justify-content: space-between !important;
+}
+
+.single-card {
+  width: 21.27rem;
 }
